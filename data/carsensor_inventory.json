@@ -33,8 +33,8 @@
     "engine_size": "660cc",
     "inspection": "車検整備付",
     "repair_history": "なし",
-    "price": "89.0万円",
-    "total_price": "99.8万円",
+    "price": "80.0万円",
+    "total_price": "89.9万円",
     "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/286/338/U00054286338/U00054286338_004L.JPG",
     "detail_link": "https://www.carsensor.net/usedcar/detail/AU7359904382/index.html"
   },
@@ -167,5 +167,18 @@
     "total_price": "294.8万円",
     "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/803/810/U00048803810/U00048803810_001L.JPG",
     "detail_link": "https://www.carsensor.net/usedcar/detail/AU6311490624/index.html"
+  },
+  {
+    "name": "スズキ エブリイ",
+    "description": "660 PA リミテッド ハイルーフ 5AGS車 4WD　（スペリアホワイト）",
+    "year": "2020(R02)",
+    "mileage": "4.4万km",
+    "engine_size": "660cc",
+    "inspection": "2028(R10)年10月",
+    "repair_history": "なし",
+    "price": "74.0万円",
+    "total_price": "82万円",
+    "image_url": "https://ccsrpcma.carsensor.net/CSphoto/bkkn/746/335/U00054746335/U00054746335_002L.JPG",
+    "detail_link": "https://www.carsensor.net/usedcar/detail/AU7596795406/index.html"
   }
 ]
